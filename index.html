@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Beyond The Universe — by Souvik Debnath</title>
+  <meta name="author" content="Souvik Debnath">
+  <meta name="description" content="Beyond The Universe: an original interactive digital experience, designed and developed by Souvik Debnath.">
+  <meta name="theme-color" content="#03030c">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Designed & Developed by Souvik Debnath — An Original Digital Creation -->
+  <div id="loader"><div class="loader-orb"></div><p>Charting the cosmos…</p></div>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <header id="hud" hidden>
+    <button class="brand" data-go="universe" aria-label="Back to the universe map">Beyond The Universe</button>
+    <nav id="nav" aria-label="Dimensions"></nav>
+    <button id="sound" class="icon-btn" aria-label="Toggle sound" aria-pressed="false">♪</button>
+  </header>
+
+  <main id="stage">
+    <!-- 1. COSMIC ENTRANCE -->
+    <section class="screen active" id="entrance">
+      <div class="center">
+        <p class="kicker">An Original Digital Creation</p>
+        <h1 class="title">Beyond<br>The Universe</h1>
+        <p id="welcome" class="lead" aria-live="polite"></p>
+        <div class="row">
+          <button class="btn primary" id="begin">Begin the journey</button>
+          <button class="btn ghost" id="silent">Enter silently</button>
+        </div>
+        <p class="signature">Designed &amp; Developed by Souvik Debnath</p>
+      </div>
+    </section>
+
+    <!-- 2. EXPLORE THE UNIVERSE -->
+    <section class="screen" id="universe">
+      <div class="head"><h2>Explore the Universe</h2><p>Five worlds are waiting, <span data-bind="name"></span>. Tap a planet to travel there.</p></div>
+      <div class="galaxy" id="galaxy"></div>
+    </section>
+
+    <!-- 3. MEMORY DIMENSION -->
+    <section class="screen" id="memory">
+      <div class="head"><h2>Memory Dimension</h2><p>Tap a memory crystal to open it.</p></div>
+      <div class="memories" id="memories"></div>
+    </section>
+
+    <!-- 4. SECRET DIMENSION -->
+    <section class="screen" id="secret">
+      <div class="head"><h2>Secret Dimension</h2><p>Move through the dark. Messages appear near your light. Tap a faint spark to keep it.</p></div>
+      <div class="field" id="secretField"></div>
+      <p class="counter" id="secretCount"></p>
+    </section>
+
+    <!-- 5. DREAM DIMENSION -->
+    <section class="screen" id="dream">
+      <div class="head"><h2>Dream Dimension</h2><p>Every lantern holds a wish. Tap one to release it.</p></div>
+      <div class="field lanterns" id="wishField"></div>
+      <div class="glass wish-box"><p id="wishText" aria-live="polite">Your wish will appear here.</p>
+        <form id="wishForm"><input id="wishInput" maxlength="90" placeholder="Add your own wish…" aria-label="Add your own wish"><button class="btn small" type="submit">Add wish</button></form>
+      </div>
+    </section>
+
+    <!-- 6. THE MYSTERY CHALLENGE -->
+    <section class="screen" id="challenge">
+      <div class="head"><h2>The Mystery Challenge</h2><p>Three trials guard the final portal.</p></div>
+      <div class="glass puzzle">
+        <div class="dots" id="dots"></div>
+        <div id="puzzle"></div>
+        <div id="solved" hidden><h3>The portal is open.</h3><p>You passed every trial.</p><button class="btn primary" data-go="portal">Enter the Final Portal</button></div>
+      </div>
+    </section>
+
+    <!-- 7. THE FINAL PORTAL -->
+    <section class="screen" id="portal">
+      <div class="center">
+        <div class="portal-ring" aria-hidden="true"></div>
+        <h2 class="title small">The Final Portal</h2>
+        <p id="final" class="lead" aria-live="polite"></p>
+        <div class="row"><button class="btn primary" id="again">Celebrate again</button><button class="btn ghost" data-go="about">Meet the creator</button></div>
+        <p class="signature">Designed &amp; Developed by Souvik Debnath<br><span>An Original Digital Creation</span></p>
+      </div>
+    </section>
+
+    <!-- 8. ABOUT THE CREATOR -->
+    <section class="screen" id="about">
+      <div class="head"><h2>About the Creator</h2></div>
+      <div class="glass creator">
+        <div class="seal" aria-hidden="true">SD</div>
+        <dl>
+          <dt>Creator</dt><dd>Souvik Debnath</dd>
+          <dt>Role</dt><dd>Digital Creator &amp; Developer</dd>
+          <dt>Project</dt><dd>Beyond The Universe</dd>
+        </dl>
+        <p>Every pixel, line of code and sound in this world was built by hand with pure HTML, CSS and JavaScript.</p>
+        <p class="signature">Designed &amp; Developed by Souvik Debnath<br><span>An Original Digital Creation</span></p>
+        <button class="btn ghost" data-go="universe">Back to the universe</button>
+      </div>
+    </section>
+  </main>
+
+  <footer id="foot">Designed &amp; Developed by Souvik Debnath · An Original Digital Creation</footer>
+  <div id="toast" role="status"></div>
+  <noscript><p style="position:fixed;inset:0;display:grid;place-items:center;background:#03030c;color:#fff;z-index:99">Please enable JavaScript to enter Beyond The Universe.</p></noscript>
+  <script src="js/script.js"></script>
+</body>
+</html>
