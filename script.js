@@ -11,9 +11,9 @@ const CONFIG = {
   welcome: "Beyond every star, there is a place made only for you. Step inside.",
   music: "",                       // e.g. "assets/audio/music.mp3". Empty = built-in generated ambient music
   memories: [                      // img: any file in assets/images (falls back gracefully if missing)
-    { img: "assets/images/memory1.jpg", title: "The day we met", text: "Write your own memory here. Some moments shine brighter than any star." },
-    { img: "assets/images/memory2.jpg", title: "Our laughter", text: "Replace this with a story only the two of you remember." },
-    { img: "assets/images/memory3.jpg", title: "Always there", text: "Thank you for every time you stayed when it mattered." }
+    { img: "memory1.svg", title: "The day we met", text: "Write your own memory here. Some moments shine brighter than any star." },
+    { img: "memory2.svg", title: "Our laughter", text: "Replace this with a story only the two of you remember." },
+    { img: "memory3.svg", title: "Always there", text: "Thank you for every time you stayed when it mattered." }
   ],
   secrets: [                       // hidden messages, scattered at random positions
     "You make ordinary days feel infinite.",
